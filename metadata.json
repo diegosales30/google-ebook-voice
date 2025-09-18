@@ -1,0 +1,5 @@
+{
+  "name": "Google Ebook Voice",
+  "description": "An intelligent ebook reader that brings your books to life with AI-powered, emotionally adaptive narration. Upload your books and listen as the AI interprets the story, changing its tone for dialogue, action, and suspense, creating an immersive audiobook experience. You can also read manually with realistic page-turn animations.",
+  "requestFramePermissions": []
+}
